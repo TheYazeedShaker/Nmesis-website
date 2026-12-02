@@ -49,5 +49,9 @@
     <div class="mobile-social"><a href="mailto:{{site.email}}">{{site.email}}</a>{{{socialLinks}}}{{{themeToggle}}}</div>
   </dialog>
   <div class="form-notice" role="status" hidden></div>
+  <script type="module">
+    import { inject } from 'https://cdn.jsdelivr.net/npm/@vercel/analytics@1/+esm';
+    inject();
+  </script>
 </body>
 </html>
